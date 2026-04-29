@@ -114,7 +114,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/kero12-eg/Financi_UI.git
+git clone https://github.com/Hesham-Hamdy1/Financi_App.git
 ```
 
 ### 2. Go to the project folder
